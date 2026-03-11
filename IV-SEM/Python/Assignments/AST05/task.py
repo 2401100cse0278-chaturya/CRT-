@@ -1,6 +1,6 @@
 from typing import List
 
-def Collatz_Sequence(n: int) -> List:
+def Collatz_Sequence(n: int) -> List[int]:
     result = []
 
     while n != 1:
@@ -17,4 +17,3 @@ def Collatz_Sequence(n: int) -> List:
 if __name__ == '__main__':
     n = int(input())
     print(Collatz_Sequence(n))
-
